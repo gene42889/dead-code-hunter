@@ -1,0 +1,8 @@
+{
+  "slug": "dead-code-hunter",
+  "name": "Dead Code Hunter CLI",
+  "tagline": "Unearth unused functions, classes, and imports across your Python codebase instantly.",
+  "price_usd": 19.0,
+  "verified": true,
+  "wallet_address": "0x55C8eA30A6bd6175A73d74EB5FacD115A758d4a0"
+}
